@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "SibiDharshini",
+      "age": 23,
+      "city": "Coimbatore"
+    },
+    {
+      "id": 2,
+      "name": "Aravind Kumar",
+      "age": 25,
+      "city": "Chennai"
+    },
+    {
+      "id": 3,
+      "name": "Priya Lakshmi",
+      "age": 22,
+      "city": "Madurai"
+    },
+    {
+      "id": 4,
+      "name": "Karthikeyan",
+      "age": 27,
+      "city": "Salem"
+    },
+    {
+      "id": 5,
+      "name": "Kamachi",
+      "age": 21,
+      "city": "Erode"
+    },
+    {
+      "id": 6,
+      "name": "Vignesh",
+      "age": 24,
+      "city": "Tirunelveli"
+    },
+    {
+      "id": 7,
+      "name": "Meena",
+      "age": 26,
+      "city": "Trichy"
+    },
+    {
+      "id": 8,
+      "name": "Pranav",
+      "age": 28,
+      "city": "Thanjavur"
+    },
+    {
+      "id": 9,
+      "name": "Anitha",
+      "age": 23,
+      "city": "Karur"
+    },
+    {
+      "id": 10,
+      "name": "Surya",
+      "age": 29,
+      "city": "Namakkal"
+    }
+  ]
+}
